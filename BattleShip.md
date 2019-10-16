@@ -30,7 +30,9 @@ You can start the game now
 ## 5. Resource we need to prepare for battleship game (Images & Sounds)
 ##PRO TIP
 ![](https://user-images.githubusercontent.com/55726068/66894686-a6889000-f023-11e9-9371-84c8e4d67460.png)
-##Audio Files
+## Audio Files
 [Victory/Lose Audio](https://freesound.org/s/470083/)
+
 [Shot Missed Audio](https://freesound.org/s/470084/)
+
 [Shot Landed Audio](https://freesound.org/s/155235/)
