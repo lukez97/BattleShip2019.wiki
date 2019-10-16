@@ -28,7 +28,7 @@ You can start the game now
 * Mark shots you fire on the vertical target grid.
 * Payers must tell opponent when a ship sinks.
 ## 5. Resource we need to prepare for battleship game (Images & Sounds)
-##PRO TIP
+## PRO TIP
 
 ![](https://user-images.githubusercontent.com/55726068/66894686-a6889000-f023-11e9-9371-84c8e4d67460.png)
 ## Audio Files
