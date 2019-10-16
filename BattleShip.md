@@ -1,4 +1,4 @@
-## 1. Team and title Details
+## 1. Team and Title Details
 ![](https://user-images.githubusercontent.com/55726068/66893475-beaae000-f020-11e9-9637-7cb833dd7e93.PNG)
 ### Our team memberts are:
 * Bong Siaw Zhen 101209109 (Leader)
@@ -17,3 +17,4 @@ Display the personal information and the level of it, you can also reset the pla
 ![](https://user-images.githubusercontent.com/55726068/66893146-f9604880-f01f-11e9-81ba-43e66dccf273.PNG)
 You can start the game now
 ![](https://user-images.githubusercontent.com/55726068/66893147-f9604880-f01f-11e9-89bd-63cdbf15a406.PNG)
+
