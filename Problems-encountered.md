@@ -33,8 +33,7 @@
 - Missing CS file name for the methods
 
 # Listing of any unused files
-1. AIHardPlayer : Game difficulty remains the same even if you selected Hard difficulty level.
-2. AIMediumPlayer : Game difficulty remains the same even if you selected Medium difficulty level.
+-
 
 # Listing of files and description
 1. DeploymentController.cs : Responsible for deployment from user.
